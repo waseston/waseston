@@ -1,4 +1,9 @@
 ## Hi there 👋
+I'm Aleksandr Proshchaev.
+
+Currently i'm studying COmputer Science in NHL Stenden.
+I'm a first year student.
+This is my personal GitHub Where I upload my projects, and university assessments.
 
 <!--
 **waseston/waseston** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
